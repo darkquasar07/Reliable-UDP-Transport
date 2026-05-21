@@ -1,0 +1,11 @@
+# Object files
+*.o
+
+# Executables
+reliable
+uc
+
+# macOS metadata
+.DS_Store
+._*
+__MACOSX/
